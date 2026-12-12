@@ -31,6 +31,17 @@ All technologies listed here are part of the **Aevov Font/Formula Technology (AF
 - **AFT Extended**: 1,133 mappings for Science, Law, and Logic.
 - **AFT Quantum**: Fractal-composed operators for the Cognitive Mesh.
 
+## Position Layer
+
+The index above lists implementation surfaces and the lineage they descend from. The position they implement is
+published separately, as seven papers in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record names Ifá cosmology as the root and not the
+reverse. Those papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence), mirrored as the dataset
+[datasets/wpwakanda/philosophy-of-intelligence-papers](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers), and formalised into checkable conditions in
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence). The physics the estate claims is [aevov/ResonancePhysics](https://github.com/aevov/ResonancePhysics) and the
+framework is [aevov/afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework).
+
 ## ⚖️ Sovereign Prior Art
 Each repository contains its own **SOVEREIGNTY.md** or **PERPETUITY.md** declaration. By linking them here, we create a unified, immutable record of Aevov’s intellectual bedrock.
 
